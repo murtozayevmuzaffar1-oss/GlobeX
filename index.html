@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlobeX | Smart Localization</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <div class="logo">
+            <span class="logo-icon">🌐</span>
+            <div>
+                <h2>GlobeX</h2>
+                <small>Smart Localization</small>
+            </div>
+        </div>
+
+        <nav>
+            <button class="nav-item active" data-nav="home">🏠 <span data-i18n="home">Bosh sahifa</span></button>
+            <button class="nav-item" data-nav="settings">⚙️ <span data-i18n="settings">Sozlamalar</span></button>
+            <button class="nav-item" data-nav="about">ℹ️ <span data-i18n="about">Loyiha haqida</span></button>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="rocket">🚀</div>
+            <h3>Dunyo bo‘ylab bir ilova!</h3>
+            <p>Ko‘p tilli imkoniyatlar</p>
+        </div>
+
+        <div class="sidebar-footer">© 2026 GlobeX Platform</div>
+    </aside>
+
+    <main class="main">
+
+        <header class="topbar">
+            <div>
+                <span class="online-dot"></span>
+                <span data-i18n="status">Tizim faol</span>
+            </div>
+
+            <div class="top-actions">
+                <select id="language">
+                    <option value="uz">🇺🇿 O‘zbek</option>
+                    <option value="ru">🇷🇺 Русский</option>
+                    <option value="en">🇬🇧 English</option>
+                </select>
+                <button id="themeToggle" class="icon-btn" title="Dark / Light">☀️</button>
+            </div>
+        </header>
+
+        <section id="homePage" class="page">
+
+            <section class="hero">
+                <div class="hero-content">
+                    <span class="tag">🌍 SMART LOCALIZATION SYSTEM</span>
+                    <h1 data-i18n="welcome">Xush kelibsiz!</h1>
+                    <p data-i18n="description">
+                        Ilovamiz dunyoning turli tillari va mintaqalariga moslashadi.
+                    </p>
+                    <button class="primary-btn" id="exploreBtn">
+                        <span data-i18n="explore">Imkoniyatlarni ko‘rish</span> →
+                    </button>
+                </div>
+
+                <div class="globe">🌐</div>
+            </section>
+
+            <section class="section-heading">
+                <h2 data-i18n="regional">Mintaqaviy sozlamalar</h2>
+                <span>⚡ LIVE</span>
+            </section>
+
+            <section class="settings-grid">
+
+                <div class="setting-card">
+                    <div class="card-icon purple">🌍</div>
+                    <h3 data-i18n="country">Mamlakat</h3>
+                    <select id="country">
+                        <option value="UZ">🇺🇿 O‘zbekiston</option>
+                        <option value="RU">🇷🇺 Rossiya</option>
+                        <option value="US">🇺🇸 AQSH</option>
+                        <option value="GB">🇬🇧 Buyuk Britaniya</option>
+                        <option value="DE">🇩🇪 Germaniya</option>
+                        <option value="KR">🇰🇷 Janubiy Koreya</option>
+                    </select>
+                </div>
+
+                <div class="setting-card">
+                    <div class="card-icon green">📅</div>
+                    <h3 data-i18n="date">Sana</h3>
+                    <p id="dateValue">--</p>
+                    <small data-i18n="dateFormat">Mintaqaviy sana formati</small>
+                </div>
+
+                <div class="setting-card">
+                    <div class="card-icon orange">🕒</div>
+                    <h3 data-i18n="time">Mahalliy vaqt</h3>
+                    <p id="timeValue">--:--:--</p>
+                    <small data-i18n="timeFormat">Avtomatik yangilanadi</small>
+                </div>
+
+                <div class="setting-card">
+                    <div class="card-icon blue">💰</div>
+                    <h3 data-i18n="currency">Valyuta</h3>
+                    <p id="currencyValue">100 000 so‘m</p>
+                    <small data-i18n="currencyFormat">Mintaqaga mos format</small>
+                </div>
+
+            </section>
+
+            <section class="section-heading">
+                <h2 data-i18n="features">Platforma imkoniyatlari</h2>
+            </section>
+
+            <section class="features-grid">
+                <div class="feature-card">
+                    <span>🌐</span>
+                    <h3 data-i18n="multi">Ko‘p tillilik</h3>
+                    <p data-i18n="multiDesc">Uch xil tilda ishlash imkoniyati.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span>📍</span>
+                    <h3 data-i18n="region">Mintaqaga moslik</h3>
+                    <p data-i18n="regionDesc">Turli mamlakatlarga moslashish.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span>⏱️</span>
+                    <h3 data-i18n="format">Formatlar</h3>
+                    <p data-i18n="formatDesc">Sana, vaqt va valyuta formatlari.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span>✨</span>
+                    <h3 data-i18n="design">Zamonaviy dizayn</h3>
+                    <p data-i18n="designDesc">Qulay va intuitiv interfeys.</p>
+                </div>
+            </section>
+
+        </section>
+
+        <section id="settingsPage" class="page hidden">
+            <h1 data-i18n="settings">Sozlamalar</h1>
+            <p data-i18n="settingsInfo">Til va mintaqangizni shu yerdan o‘zgartiring.</p>
+
+            <div class="setting-panel">
+                <label data-i18n="selectLang">Interfeys tili</label>
+                <select id="language2">
+                    <option value="uz">🇺🇿 O‘zbek</option>
+                    <option value="ru">🇷🇺 Русский</option>
+                    <option value="en">🇬🇧 English</option>
+                </select>
+
+                <label data-i18n="selectCountry">Mamlakat va mintaqa</label>
+                <select id="country2">
+                    <option value="UZ">🇺🇿 O‘zbekiston</option>
+                    <option value="RU">🇷🇺 Rossiya</option>
+                    <option value="US">🇺🇸 AQSH</option>
+                    <option value="GB">🇬🇧 Buyuk Britaniya</option>
+                    <option value="DE">🇩🇪 Germaniya</option>
+                    <option value="KR">🇰🇷 Janubiy Koreya</option>
+                </select>
+                <p class="hint" data-i18n="hint">Tanlangan sozlamalar avtomatik qo‘llaniladi.</p>
+            </div>
+        </section>
+
+        <section id="aboutPage" class="page hidden">
+            <h1 data-i18n="about">Loyiha haqida</h1>
+            <div class="setting-panel">
+                <h2>GlobeX — Smart Localization Platform</h2>
+                <p data-i18n="aboutDesc">
+                    Ushbu loyiha ilovalarni turli tillar va mintaqalarga moslashtirish uchun ishlab chiqilgan.
+                </p>
+                <div class="author-info">
+                    <p><strong data-i18n="student">Bajardi:</strong> Murtazoyev Muzaffar</p>
+                    <p><strong data-i18n="teacher">Qabul qildi:</strong> Sanayev Mashrab</p>
+                    <p><strong data-i18n="subject">Mavzu:</strong> Ilovalarni turli tillarda lokalizatsiya va mintaqalar uchun moslashtirish</p>
+                    <p><strong>2026</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>GlobeX © 2026 | Developed by Murtazoyev Muzaffar</p>
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
